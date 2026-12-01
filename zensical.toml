@@ -1,0 +1,15 @@
+
+[project]
+site_name = "电磁阀工程技术知识库"
+site_url = "https://wqbbaby.github.io/"
+site_description = "围绕电磁阀设计、仿真、材料、制造工艺与试验验证的工程技术知识库。"
+docs_dir = "docs"
+
+[project.theme]
+language = "zh"
+features = [
+  "navigation.path",
+  "navigation.instant",
+  "navigation.top",
+  "search.highlight",
+]
